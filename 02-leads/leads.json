@@ -3828,10 +3828,10 @@
       "employee_estimate": "5-20",
       "source": "google_maps_linkedin",
       "sourced_date": "2026-08-11",
-      "status": "new",
+      "status": "responded",
       "emails_sent": 0,
       "last_email_date": null,
-      "response_status": null,
+      "response_status": "question",
       "notes": "",
       "id": "lead_000182",
       "concept_assigned": "B"
